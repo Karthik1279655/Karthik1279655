@@ -32,6 +32,7 @@ and AI-assisted reliability engineering.
 
 ### Altimetrik | Senior Site Reliability Engineer
 **April 2026 – Present**
+
 **Client : Samsung SDS India**
 
 - Global E-commerce platform monitoring and reliability.
@@ -42,6 +43,7 @@ and AI-assisted reliability engineering.
 
 ### Sasken | Site Reliability Engineering
 **May 2025 – April 2026**
+
 **Client : Honeywell Automation India Limited**
 
 - Enterprise application monitoring and production support.
@@ -51,6 +53,7 @@ and AI-assisted reliability engineering.
 
 ### Sasken | Automotive System Administration
 **September 2022 – April 2025**
+
 **Client : Zoox (Amazon)**
 
 - Hardware-in-the-Loop testing infrastructure support.
