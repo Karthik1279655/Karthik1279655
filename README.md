@@ -16,8 +16,8 @@
 
 ## 👨‍💻 About Me
 
-I am a Site Reliability Engineer with over four years of IT
-experience across e-commerce, automotive and enterprise
+I am a Site Reliability Engineer with over 4 years of IT
+experience across E-commerce, Automotive, Industrial Automation and Enterprise
 technology environments.
 
 My professional experience includes production operations,
@@ -32,8 +32,9 @@ and AI-assisted reliability engineering.
 
 ### Altimetrik | Senior Site Reliability Engineer
 **April 2026 – Present**
+## Client : Samsung SDS India
 
-- Global e-commerce platform monitoring and reliability.
+- Global E-commerce platform monitoring and reliability.
 - Application and infrastructure observability.
 - Production incident response and troubleshooting.
 - Business-critical event and release monitoring.
@@ -41,14 +42,16 @@ and AI-assisted reliability engineering.
 
 ### Sasken | Site Reliability Engineering
 **May 2025 – April 2026**
+## Client : Honeywell Automation India Limited 
 
 - Enterprise application monitoring and production support.
 - Azure Kubernetes environment troubleshooting.
 - Incident response and escalation management.
 - Log analysis, operational documentation and runbooks.
 
-### Sasken | Automotive Infrastructure & DevOps
-**December 2022 – April 2025**
+### Sasken | Automotive System Administration
+**September 2022 – April 2025**
+## Client : Zoox (Amazon)
 
 - Hardware-in-the-Loop testing infrastructure support.
 - Linux system administration and troubleshooting.
